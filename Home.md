@@ -1,5 +1,4 @@
 # Motor Rehabilitation
-![](https://i.imgur.com/Woaw2ee.png)
 
 <p align="justify">
 This application is an aid to the rehabilitation of patients suffering from stroke, developed by students of Software Engineering at UnB (University of Brasilia).
