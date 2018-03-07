@@ -3,7 +3,7 @@
 Data|Versão|Descrição|Autor
 -|-|-|-
 07/03|1.0.0|Adição dos artefatos do documento de visão|Djorkaeff Alexandre
-
+07/03|1.0.1|Adição dos subitens 2.2 e 2.3|Guilherme Siqueira
 # Sumário
 
 1. [Introdução](#1)
