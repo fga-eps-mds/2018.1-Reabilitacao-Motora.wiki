@@ -8,6 +8,7 @@ Esta aplicação é um auxílio para a reabilitação de pacientes que sofreram 
 
 | Nome                  | Disciplina | E-mail                     | Github              |
 |-----------------------|:----------:|----------------------------|---------------------|
+| Vitor Falcão Costa    | EPS        | vitorfhcosta@gmail.com     | [@vitorfhc](https://github.com/vitorfhc)|
 
 ## Equipe de Desenvolvimento
 
