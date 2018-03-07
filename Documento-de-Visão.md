@@ -4,6 +4,7 @@ Data|Versão|Descrição|Autor
 -|-|-|-
 07/03|1.0.0|Adição dos artefatos do documento de visão|Djorkaeff Alexandre
 07/03|1.0.1|Adição dos subitens 2.2 e 2.3|Guilherme Siqueira
+07/03|1.0.2|Atualização dos subitens 3.3.1 e 3.3.2|Guilherme Siqueira
 # Sumário
 
 1. [Introdução](#1)
@@ -77,15 +78,15 @@ ___
 
 ##### 2.2 <a name="2_2">Descrição do problema</a>
 
-|**O problema de**|falta de eficiência em análises fisioterapêuticas|
+|**O problema de**|Falta de eficiência em análises fisioterapêuticas|
 |:---|:---|
-|**afeta**|fisioterapeutas e pacientes|
+|**afeta**|Fisioterapeutas e pacientes|
 |**cujo impacto é**|entrega de resultados quantitativos e numéricos ao fisioterapeuta|
 |**uma boa solução seria**|um sistema que analise os movimentos do paciente e forneça dados precisos sobre o movimento realizado|
 
 ##### 2.3 <a name="2_3">Instrução de Posição do Produto</a>
 
-|**Para** |fisioterapeutas e pacientes|
+|**Para** |Fisioterapeutas e pacientes|
 |:---|:---|
 |**Que** |precisem de analises mais precisas para um melhor tratamento|
 |**O Reabilitação Motora**|é uma aplicação para otimizar a fisioterapia|
@@ -115,7 +116,7 @@ Nome|Descrição
 
 ###### 3.3.1 Equipe de Desenvolvimento
 
-Representante|Djorkaeff Alexandre Vilela Pereira.
+Representante|Djorkaeff Alexandre, Guilherme de Lyra, Guilherme Siqueira, João Lucas.
 -|-
 **Descrição**|Desenvolvedores.
 **Tipo**|Estudantes da FGA da disciplina MDS.
@@ -127,7 +128,7 @@ Representante|Djorkaeff Alexandre Vilela Pereira.
 
 ###### 3.3.2 Equipe de Gestão de Projeto
 
-Representante|
+Representante|Lucas Malta, Vitor Falcão, Arthur Diniz, Victor Moura, Romeu Carvalho.
 -|-
 **Descrição**|Gerenciamento de projeto.
 **Tipo**|Estudantes da matéria EPS da FGA.
