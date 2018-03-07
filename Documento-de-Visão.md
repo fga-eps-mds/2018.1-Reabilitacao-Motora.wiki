@@ -77,21 +77,21 @@ ___
 
 ##### 2.2 <a name="2_2">Descrição do problema</a>
 
-|**O problema de**||
+|**O problema de**|falta de eficiência em análises fisioterapêuticas|
 |:---|:---|
-|**afeta**||
-|**cujo impacto é**||
-|**uma boa solução seria**||
+|**afeta**|fisioterapeutas e pacientes|
+|**cujo impacto é**|entrega de resultados quantitativos e numéricos ao fisioterapeuta|
+|**uma boa solução seria**|um sistema que analise os movimentos do paciente e forneça dados precisos sobre o movimento realizado|
 
 ##### 2.3 <a name="2_3">Instrução de Posição do Produto</a>
 
-|**Para** ||
+|**Para** |fisioterapeutas e pacientes|
 |:---|:---|
-|**Que** ||
-|**O Reabilitação Motora**||
-|**Que**||
-|**Diferente de**||
-|**Nosso produto**||
+|**Que** |precisem de analises mais precisas para um melhor tratamento|
+|**O Reabilitação Motora**|é uma aplicação para otimizar a fisioterapia|
+|**Que**|faz a leitura por sensores dos movimentos do paciente e efetua uma analise automática dos mesmos|
+|**Diferente de**|avaliações subjetivas e qualitativas efetuadas por fisioterapeutas|
+|**Nosso produto**|é uma solução para chegar a melhores resultados em sessões de fisioterapias|
 
 ___
 
