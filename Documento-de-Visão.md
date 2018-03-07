@@ -2,7 +2,7 @@
 
 | Data       | Versão | Descrição            | Autor             |
 |:----------:|:------:|:--------------------:|:-----------------:|
-| 07/03/2017 | 0.0    | Criação do Documento | Djorkaeff Alexandre |
+| 07/03/2018 | 0.0    | Criação do Documento | Djorkaeff Alexandre |
 
 
 ------
