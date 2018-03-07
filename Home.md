@@ -1,7 +1,7 @@
-# Motor Rehabilitation
+# Reabilitação Motora
 
 <p align="justify">
-This application is an aid to the rehabilitation of patients suffering from stroke, developed by students of Software Engineering at UnB (University of Brasilia).
+Esta aplicação é um auxílio para a reabilitação de pacientes que sofreram de AVC, desenvolvido por estudantes de Engenharia de Software da UnB (Universidade de Brasília).
 </p>
 
 ## Equipe de Gerenciamento
