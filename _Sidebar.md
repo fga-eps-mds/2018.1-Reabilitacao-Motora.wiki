@@ -1,7 +1,12 @@
 ## Templates
 
+## Templates
+
 * [Issue](https://github.com/fga-gpp-mds/2018.1-Motor-Rehabilitation/blob/master/docs/ISSUE_TEMPLATE.md)
 * [Pull Request](https://github.com/fga-gpp-mds/2018.1-Motor-Rehabilitation/blob/master/docs/PULL_REQUEST_TEMPLATE.md)
+* [Commit]()
+* [Branch]()
+* [Folha de Estilo]()
 
 ## Artefatos de Desenvolvimento
 
