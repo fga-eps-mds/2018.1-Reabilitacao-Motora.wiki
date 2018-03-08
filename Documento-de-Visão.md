@@ -5,6 +5,7 @@ Data|Versão|Descrição|Autor
 07/03|1.0.0|Adição dos artefatos do documento de visão|Djorkaeff Alexandre
 07/03|1.0.1|Adição dos subitens 2.2 e 2.3|Guilherme Siqueira
 07/03|1.0.2|Atualização dos subitens 3.3.1 e 3.3.2|Djorkaeff Alexandre
+08/03|1.0.3|Adição do item 4|Guilherme Siqueira
 # Sumário
 
 1. [Introdução](#1)
@@ -160,7 +161,7 @@ Necessidade|Interesse|Solução Atual|Solução Proposta
 ___
 
 ### 4. <a name="4">Visão Geral do Produto</a>
-
+A aplicação analisará de forma automática, com auxílio de sensores, o movimento do braço (desde o ombro até a mão) dos pacientes de sessões de fisioterapia, apresentando um modelo esqueletal completo do mesmo e dando para o usuário, em tempo real, os resultados da estimação dos movimentos realizados. Esses resultados são menos propensos a erros antrópicos, pois são analisados pelo software e resultados quantitativos e numéricos são entregues ao fisioterapeuta.
 
 ___
 
