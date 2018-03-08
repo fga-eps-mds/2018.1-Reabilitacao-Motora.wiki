@@ -1,4 +1,5 @@
-
+<h1 align="center">Grupo 7</h1>
+![](https://i.imgur.com/EQ7bvMS.gif)
 ## Templates
 
 * [Issue](https://github.com/fga-gpp-mds/2018.1-Motor-Rehabilitation/blob/master/docs/ISSUE_TEMPLATE.md)
