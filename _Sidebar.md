@@ -6,9 +6,9 @@
 
 * [Issue](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Issue)
 * [Pull Request](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Pull-Request)
-* [Commit](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Commits)
-* [Branch](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Branches)
-* [Style Sheet](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Style-Sheet)
+* [Commit :warning: ](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Commits)
+* [Branch :warning:](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Branches)
+* [Style Sheet :warning:](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Style-Sheet)
 
 ## ![](http://www.stack.nl/~dimitri/doxygen/images/doxygen.png)
 * [Installation and Running](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Doxygen-Installation-and-Running)
