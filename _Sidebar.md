@@ -10,6 +10,10 @@
 * [Branch]()
 * [Folha de Estilo]()
 
+## ![](http://www.stack.nl/~dimitri/doxygen/images/doxygen.png)
+* [Installation and Running](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Doxygen-Installation-and-Running)
+* [Documentation and Examples](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Doxygen-Documentation-and-Examples)
+
 ## Artefatos de Desenvolvimento
 
 * [Documento de Visão](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Documento-de-Vis%C3%A3o)
