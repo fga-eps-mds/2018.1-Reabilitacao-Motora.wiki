@@ -103,7 +103,8 @@ ___
 Nome|Descrição|Responsabilidade
 --|--|--
 | Equipe de Desenvolvimento | Estudantes da disciplina Métodos de Desenvolvimento de *Software* da Universidade de Brasília Campus Gama | Desenvolvimento, Documentação, Implementação e Testes do *Software* solicitado. |
-| Equipe de Gestão de Processo | Estudantes da disciplina de Engenharia de Produto de *Software* da Universidade de Brasília Campus Gama | Gerir o desenvolvimento do produto, Identificar erros e *bugs* e Instruir caminhos e soluções para um bom desenvolvimento. |
+| Equipe de Gestão de Processo | Estudantes da disciplina de Engenharia de Produto de *Software* da Universidade de Brasília Campus Gama | Gerir o desenvolvimento do produto, Identificar erros e *bugs* e Instruir caminhos e soluções para um bom desempenho. |
+| Professora | Professora das disciplinas Métodos de Desenvolvimento de *Software* e Engenharia de Produto de *Software* da Universidade de Brasília Campus Gama | Avaliar e Orientar os estudantes de ambas disciplinas. |
 
 ##### 3.1 <a name="3_1">Resumo dos Usuários</a>
 
