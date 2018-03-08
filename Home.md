@@ -1,5 +1,5 @@
 # Reabilitação Motora
-
+![](https://i.imgur.com/CHFhQf8.png)
 <p align="justify">
 Esta aplicação é um auxílio para a reabilitação de pacientes que sofreram de AVC, desenvolvido por estudantes de Engenharia de Software da UnB (Universidade de Brasília).
 </p>
