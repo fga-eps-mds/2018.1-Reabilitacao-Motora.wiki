@@ -1,5 +1,10 @@
-# Branches creation
+## Histórico de Versões
 
+Data|Versão|Descrição|Autor
+-|-|-|-
+08/03/2018|1.0.0| Criação do documento |Arthur Diniz
+
+## Branches creation
 
 * To create a branch, the following model must be applied:
 ```
@@ -21,7 +26,7 @@ Issue_Number-BranchName
 Issue_Number-BranchName
 ```
 
-### Practical Example:
+## Practical Example:
 ```
 Issue_64-FixPhysicsLateUpdate
 ```
