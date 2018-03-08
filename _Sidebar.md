@@ -6,7 +6,7 @@
 
 * [Issue](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Issue)
 * [Pull Request](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Pull-Request)
-* [Commit]()
+* [Commit](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Commits)
 * [Branch]()
 * [Folha de Estilo]()
 
