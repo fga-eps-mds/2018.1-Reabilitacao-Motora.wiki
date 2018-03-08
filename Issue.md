@@ -1,18 +1,22 @@
-# US X - Issue Title
+## Histórico de Versões
+
+Data|Versão|Descrição|Autor
+-|-|-|-
+06/03/2018|1.0.0| Criação do documento |Romeu Carvalho
+
 ---
-### Description:
-Short and useful issue's description.
 
-### Acceptance criteria
-Acceptance criteria for the issue being accepted. 
-- [ ] Unit Tests passing
-- [ ] Something else
-- [ ] No creativity here
+## US X - Título da Issue
+
+### Descrição:
+Descrição sucinta da Issue.
+
+### Critérios de aceitação
+Critérios de Aceitação para Issue sem marcada como concluída
+- [ ]
+- [ ]
+- [ ]
 
 
-### Tasks
-Section for more complex issues. All the tasks the issue must guarantee is working.
-- [ ] Login is redirecting to last page
-- [ ] Developers are getting coffee constantly
-- [ ] Login page has _forgot password_ link
-- [ ] No animals mistreated
+### Tarefas
+Tarefas necessárias para concluir a US.
