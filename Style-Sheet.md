@@ -3,6 +3,7 @@
 Data|Versão|Descrição|Autor
 -|-|-|-
 08/03/2018|1.0.0| Criação do documento |Arthur Diniz
+08/03/2018|1.0.0| Revisão e correção de erros | Vitor Falcão
 
 ---
 
@@ -210,7 +211,8 @@ Data|Versão|Descrição|Autor
 ``` csharp
 
     // Good example
-    void Update () {
+    void Update ()
+    {
       float h = Input.GetAxis("Horizontal");
       float xPos = h * range;
 
@@ -219,7 +221,8 @@ Data|Versão|Descrição|Autor
     }
 
     // Bad example
-    void Update () {
+    void Update () 
+    {
       float h=Input.GetAxis("Horizontal");
       float xPos=h*range;
 
@@ -265,8 +268,8 @@ Data|Versão|Descrição|Autor
             if (player.get(j) > player.Get(j + 1))
             {
 	              Player auxiliarPlayer = player.Get(j);
-	          }
-	      }
+	    }
+	 }
     }
 
     // Bad example
@@ -277,9 +280,9 @@ Data|Versão|Descrição|Autor
             if (player.get(j) > player.get(j + 1))
             {
 	              Player auxiliarPlayer = player.get(j);
-	          }
+	    }
 
-	      }
+	}
 
     }
 ```
