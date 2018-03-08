@@ -4,6 +4,7 @@ Data|Versão|Descrição|Autor
 -|-|-|-
 08/03/2018|1.0.0| Criação do documento |Arthur Diniz
 
+---
 
 ## 0. Summary
 
