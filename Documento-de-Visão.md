@@ -112,7 +112,7 @@ Nome|Descrição|Responsabilidade
 Nome|Descrição
 -|-
 | Paciente | Pacientes com a doença que buscam tratamento com fisioterapeutas |
-| Fisioterapeuta | Profissionais da área de Fisioterapia que auxiliam pessoas com problemas de coordenação. | 
+| Fisioterapeuta | Profissionais da área de Fisioterapia que auxiliam pessoas com problemas de coordenação e mobilidade. | 
 ##### 3.2 <a name="3_2">Ambiente do Usuário</a>
 
 
