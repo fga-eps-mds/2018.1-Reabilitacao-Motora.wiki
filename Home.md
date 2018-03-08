@@ -8,8 +8,10 @@ Esta aplicação é um auxílio para a reabilitação de pacientes que sofreram 
 
 | Nome                  | Disciplina | E-mail                     | Github              |
 |-----------------------|:----------:|----------------------------|---------------------|
+| Arthur Barbosa Diniz| EPS | arthurbdiniz@gmail.com| [@arthurbdiniz](https://github.com/arthurbdiniz) |
 | Victor Moura    | EPS        | victor_cmoura@hotmail.com     | [@victorcmoura](https://github.com/victorcmoura)|
 | Vitor Falcão Costa    | EPS        | vitorfhcosta@gmail.com     | [@vitorfhc](https://github.com/vitorfhc)|
+
 
 ## Equipe de Desenvolvimento
 
