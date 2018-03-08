@@ -102,7 +102,7 @@ ___
 
 Nome|Descrição|Responsabilidade
 --|--|--
-
+| Equipe de Desenvolvimento | Estudantes da disciplina Métodos de Desenvolvimento de *Software* da Universidade de Brasília Campus Gama | Documentação, Desenvolvimento, Implementação e Testes do *Software* solicitado. |  
 
 ##### 3.1 <a name="3_1">Resumo dos Usuários</a>
 
