@@ -1,21 +1,28 @@
-US X - Issue Request title
+## Histórico de Versões
 
-## Description - _<what this pull request does?>_
-Short description of all changes and its reasons.
-This section can be written using files changes.
+Data|Versão|Descrição|Autor
+-|-|-|-
+06/03/2018|1.0.0| Criação do documento |Romeu Carvalho
 
-[Reference for the US/UC](#)
+---
 
-## Why is this pull request necessary?
-Explain why it is necessary, for example:
-_It allows a developer to get fresh coffee every morning._
+## US X - Título da História de Usuário
 
-## Criterias
+## Descrição - O que o _Pull Request_ faz
+Breve descrição sobre os arquivos alterados, com seus
+respectivos motivos
 
-Ex: 
-- [x] Created tests
-- [x] Tests passing
-- [x] Building
-- [x] No conflicts with master
+[Referência para a descrição do UC/US](#)
 
-resolves #IssueNumber
+## Porque o _Pull Request_ é necessário
+Pois permite ao coordenador acessar formulários pela pagina principal.
+
+## Critérios
+
+Ex:
+- [x] Testes criados
+- [x] Testes passando
+- [x] Build passando
+- [x] Não existem conflitos com a `master` - Se sim utilize do `git rebase`
+
+resolve #Número da US.
