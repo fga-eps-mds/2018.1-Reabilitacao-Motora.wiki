@@ -4,7 +4,7 @@
 
 ## Templates
 
-* [Issue](https://github.com/fga-gpp-mds/2018.1-Motor-Rehabilitation/blob/master/docs/ISSUE_TEMPLATE.md)
+* [Issue](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Issue)
 * [Pull Request](https://github.com/fga-gpp-mds/2018.1-Motor-Rehabilitation/blob/master/docs/PULL_REQUEST_TEMPLATE.md)
 * [Commit]()
 * [Branch]()
