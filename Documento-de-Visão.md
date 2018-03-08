@@ -2,11 +2,11 @@
 
 Data|Versão|Descrição|Autor
 -|-|-|-
-07/03|1.0.0|Adição dos artefatos do documento de visão|Djorkaeff Alexandre
-07/03|1.0.1|Adição dos subitens 2.2 e 2.3|Guilherme Siqueira
-07/03|1.0.2|Atualização dos subitens 3.3.1 e 3.3.2|Djorkaeff Alexandre
-08/03|1.0.3|Adição do item 4|Guilherme Siqueira
-08/03|1.0.4|Adição dos itens 3 e 3.1|João Lucas
+07/03|0.0.0|Adição dos artefatos do documento de visão|Djorkaeff Alexandre
+07/03|0.0.1|Adição dos subitens 2.2 e 2.3|Guilherme Siqueira
+07/03|0.0.2|Atualização dos subitens 3.3.1 e 3.3.2|Djorkaeff Alexandre
+08/03|0.0.3|Adição do item 4|Guilherme Siqueira
+08/03|0.0.4|Adição dos itens 3 e 3.1|João Lucas
 # Sumário
 
 1. [Introdução](#1)
