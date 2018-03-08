@@ -18,6 +18,7 @@ Esta aplicação é um auxílio para a reabilitação de pacientes que sofreram 
 | Djorkaeff Alexandre       | MDS        | djorkaeff.unb@gmail.com | [@djorkaeffalexandre](https://github.com/djorkaeffalexandre)   |
 | Guilherme Siqueira Brandão | MDS | guilhersiqueira@gmail.com | [@guilhermesiqueira](https://github.com/guilhermesiqueira)|
 | João Lucas Sousa Reis | MDS | joao.lucas.ssr@gmail.com | [@jlucassr](https://github.com/jlucassr)|
+| Guilherme de Lyra | MDS | guilyra12@gmail.com | [@guilhermedelyra](https://github.com/guilhermedelyra)|
 
 ## Coaches
 
