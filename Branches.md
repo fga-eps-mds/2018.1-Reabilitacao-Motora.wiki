@@ -4,6 +4,8 @@ Data|Versão|Descrição|Autor
 -|-|-|-
 08/03/2018|1.0.0| Criação do documento |Arthur Diniz
 
+---
+
 ## Branches creation
 
 * To create a branch, the following model must be applied:
