@@ -24,7 +24,7 @@ Data|Versão|Descrição|Autor
 
 [Download Unity](https://store.unity.com/download?ref=personal)
 
-## 3. Scripting
+## 3. Script
 
 ![software](https://user-images.githubusercontent.com/18387694/37229367-7fba7af8-23c2-11e8-807d-d4d0b0ce31fa.jpg)
 
