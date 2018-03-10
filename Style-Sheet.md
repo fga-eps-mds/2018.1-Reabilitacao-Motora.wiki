@@ -3,7 +3,7 @@
 Data|Versão|Descrição|Autor
 -|-|-|-
 08/03/2018|1.0.0| Criação do documento |Arthur Diniz
-08/03/2018|1.0.0| Revisão e correção de erros | Vitor Falcão
+08/03/2018|1.0.1| Revisão e correção de erros | Vitor Falcão
 
 ---
 
