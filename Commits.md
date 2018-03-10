@@ -3,17 +3,18 @@
 Data|Versão|Descrição|Autor
 -|-|-|-
 08/03/2018|1.0.0| Criação do documento |Arthur Diniz
+09/03/2018|1.0.1| Tradução para português | Victor Moura
 
 ---
 
-## Policy
+# Política de commits
 
-* Commits must use the following model:
+* Os commits devem utilizar o seguinte modelo:
 ```
-[TAG] Brief description
+[TAG] Breve descrição
 ```
 
-* Practical Example:
+* Exemplo prático:
 ```
-[BUG] Recover input movement
+[BUG] Corrige captura de movimento
 ```
