@@ -11,8 +11,8 @@
 * [Style Sheet](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Style-Sheet)
 
 ## ![](http://www.stack.nl/~dimitri/doxygen/images/doxygen.png)
-* [Installation and Running](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Doxygen-Installation-and-Running)
-* [Documentation and Examples](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Doxygen-Documentation-and-Examples)
+* [Instalação e Execução](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Doxygen-Instala%C3%A7%C3%A3o-e-Execu%C3%A7%C3%A3o)
+* [Documentação e Exemplos](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Doxygen-Documenta%C3%A7%C3%A3o-e-Exemplos)
 
 ## Artefatos de Desenvolvimento
 
