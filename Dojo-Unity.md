@@ -19,6 +19,6 @@
   * 10.3 GetAxis()
   * 10.4 OnMouseDown()
 
-#### 11.1 Delta Time
-#### 11.2 DatatypeScript
-#### 11.3 Invocar Funcões
+#### 11 Delta Time
+#### 12 DatatypeScript
+#### 13 Invocar Funcões
