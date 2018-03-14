@@ -153,35 +153,225 @@ Data|Versão|Descrição|Autor
 
 
 #### 3.5 Classes
+<p align="justify"> &emsp;&emsp;No unity cada script contém uma definição de classe. As classes é um container que armazena funções e variáveis, é uma maneira de construir coisas que funcionam juntas, é uma ferramenta de organização conhecida como **Orientação a Objetos**. O nome do construtor deve ser o mesmo nome da classe, caso um seja alterado, tenha certeza que o outro também está de acordo com essa regra. Como exemplo podemos criar uma classe para cuidar do inventário do personagem e uma classe para mover. Assim o código fica mais organizado e facil de entender.</p>
+
+```csharp
+using UnityEngine;
+using System.Collections;
+
+public class MovementControls : MonoBehaviour
+{
+    public float speed;
+    public float turnSpeed;
+
+
+    void Update ()
+    {
+        Movement();
+    }
+
+
+    void Movement ()
+    {
+        float forwardMovement = Input.GetAxis("Vertical") * speed * Time.deltaTime;
+        float turnMovement = Input.GetAxis("Horizontal") * turnSpeed * Time.deltaTime;
+
+        transform.Translate(Vector3.forward * forwardMovement);
+        transform.Rotate(Vector3.up * turnMovement);
+    }
+}
+```
+
+```csharp
+using UnityEngine;
+using System.Collections;
+
+public class Inventory : MonoBehaviour
+{
+    public class Stuff
+    {
+        public int bullets;
+        public int grenades;
+        public int rockets;
+        public float fuel;
+
+        public Stuff(int bul, int gre, int roc)
+        {
+            bullets = bul;
+            grenades = gre;
+            rockets = roc;
+        }
+
+        public Stuff(int bul, float fu)
+        {
+            bullets = bul;
+            fuel = fu;
+        }
+
+        // Constructor
+        public Stuff ()
+        {
+            bullets = 1;
+            grenades = 1;
+            rockets = 1;
+        }
+    }
+
+
+    // Creating an Instance (an Object) of the Stuff class
+    public Stuff myStuff = new Stuff(50, 5, 5);
+
+    public Stuff myOtherStuff = new Stuff(50, 1.5f);
+
+    void Start()
+    {
+        Debug.Log(myStuff.bullets);
+    }
+}
+```
+
+
 #### 3.6 Scope and Access Modifiers
-#### 3.7 Instancias
-#### 3.8 Arrays
+<p align="justify"> &emsp;&emsp;O escopo de uma variável é uma área no código em que a variável pode ser usada. A variável pode ser local ou global dentro de uma classe. Os códigos de blocos são oq normalmente definem o escopo da variável é são denotados por `{}`. Os estados `public` e `private` determinam se a variável vai poder ser acessada de outras classes ou apenas pela classe declarada. Variáveis sem tipo são locais</p>
+<p align="justify"> &emsp;&emsp;No exemplo abaixo podemos ver que a  variável answer que está dentro da função Example() é local só para essa função e não pode ser acessada de outro lugar de código. Já as variáveis alpha, beta e gamma podem ser acessadas de qualquer lugar dentro dessa class. A exceção vai para a variável alpha que além de ser acessada de dentro da classe por ela ser pública, qualquer outra classe pode acessá-la</p>
+
+```csharp
+using UnityEngine;
+using System.Collections;
+
+public class ScopeAndAccessModifiers : MonoBehaviour
+{
+    public int alpha = 5;
+    private int beta = 0;
+    private int gamma = 5;
+
+    private AnotherClass myOtherClass;
+
+    void Start ()
+    {
+        alpha = 29;
+
+        myOtherClass = new AnotherClass();
+        myOtherClass.FruitMachine(alpha, myOtherClass.apples);
+    }
+
+    void Example (int pens, int crayons)
+    {
+        int answer;
+        answer = pens * crayons * alpha;
+        Debug.Log(answer);
+    }
+
+
+    void Update ()
+    {
+        Debug.Log("Alpha is set to: " + alpha);
+    }
+}
+```
+
+#### 3.7 Arrays
+<p align="justify"> &emsp;&emsp;Os arrays são uma maneira de guardar uma coleção de dados do mesmo tipo juntas. A declaração de um array segue a seguinte forma `type[] nameOfArray = new   type[number of elements]`. Para acessar um índice de um array e inicializar basta fazer `nameOfArray[index] = value`</p>
+<p align="justify"> &emsp;&emsp;No exemplo abaixo, vamos supor que precisamos guardar 5 inteiros. Ao invés de guardar individualmente em variáveis, podemos guardar em um array. Podemos iterar dentro de um array por meio de um `for` loop.</p>
+
+```csharp
+int[] myIntArray = new int[5]; // Declaration
+
+int[] myIntArray = {12, 665, 41, 782, 198}; // Declaration and set
+
+// Another type of Access and set value
+myIntArray[0] = 12;
+myIntArray[1] = 665;
+myIntArray[2] = 41;
+myIntArray[3] = 782;
+myIntArray[4] = 198;
+
+for(int i = 0; i < myIntArray.Lenght; i++)
+{
+  Debug.Log("Array number " + i + "is: " + myIntArray[i]);
+}
+
+```
 #### 3.9 Enumeração
+<p align="justify"> &emsp;&emsp;E alguns momentos precisamos de um tipo de variável que dentro dela tem uma série de constantes. Nesse caso usamos o `Enum`. São um tipo de dado especial, que tem um específico set de valores. Cada dado dentro de uma enumeração tem um valor default inteiro relativo a sua posição que começa em 0. Esses valores podem ser alterados atribuindo por meio de um `=`. </p>
+<p align="justify"> &emsp;&emsp;Por exemplo considere os pontos em um compasso, podemos descrevê-lo usando inteiros, onde 0 = norte, 1 = leste, 2 = sul e 3 = oeste. Isso não seria muito fácil de se ler no código sendo que cada índice tem equivalência a um rumo. Então podemos criar uma enumeração.</p>
+
+```csharp
+enum Directions {North, East, South, West}; // Declaration
+
+enum Directions {North = 0, East = 45, South = 90, West = 135}; // Declaration set values
+
+enum Directions : short {North, East, South, West}; // Change type
+
+Directions myDirection; // Access
+myDirection = Directions.North;
+
+```
+
+
 #### 3.10 Switch
+<p align="justify"> &emsp;&emsp;Quando fazemos decisões em código, normalmente usamos uma série de `if`s e `else`. Uma alternativa pode ser o `switch`. O `switch` é usado quando é necessário comparar um variavel a uma série de constantes. Um uso comum pode ser fazer uma decisão em cima de um `enum`. As constantes vamo ser colocadas depois de cada `case` e por padrão no final deve ter um caso `default` que vai ser usado se não entrar em nenhum dos outros casos.</p>
+
+```csharp
+public int intelligence = 5;
+
+
+void Greet()
+{
+    switch (intelligence)
+    {
+    case 5:
+        print ("Why hello there good sir! Let me teach you about Trigonometry!");
+        break;
+    case 4:
+        print ("Hello and good day!");
+        break;
+    case 3:
+        print ("Whadya want?");
+        break;
+    case 2:
+        print ("Grog SMASH!");
+        break;
+    case 1:
+        print ("Ulg, glib, Pblblblblb");
+        break;
+    default:
+        print ("Incorrect intelligence level.");
+        break;
+    }
+}
+```
+
 #### 3.11 DatatypeScript
+<p align="justify"> &emsp;&emsp;Quando trabalhar com código inevitavelmente irá precisar trabalhar com vários tipos de variáveis. Todas as variáveis tem um **tipo de dado**. Os dois principais tipos de dados são de **Valor** e **Referência**.</p>
+<p align="justify"> &emsp;&emsp;A diferença entre os dois é que tipos de **Valor** contém valores enquanto tipos de **Referência** contém um endereço de memória onde o valor está armazenado. O resultado é que se uma variável do tipo Valor mudar apenas aquela variável específica é afetada. Se um tipo Referência muda entretanto todas as variáveis que contêm naquele endereço de memória também vão ser afetados</p>
 
+```csharp
+// Valor
 
----
+int
+float
+double
+bool
+char
+Structs // Contain one or more variable
+  * Vector3
+  * Quaternion
 
-#### 3.12 Unity Awake() e Start()
-#### 3.13 Unity Update() e FixedUpdate()
-#### 3.14 Vertor2 e Vector3
-#### 3.15 Componentes
-  * 3.15.1 Habilitando
-  * 3.15.2 Desabilitanto
-  * 3.15.3 GetComponent()
+// Referência
 
-#### 3.16 Ativando e Destruindo GameObjects
-#### 3.17 Translação e Rotação (Translate and Rotate)
-#### 3.18 Camera -> seguir objetos
-#### 3.19 Interpolação Linear e Aplicações
+Classes
+  * Transform
+  * GameObject
 
-#### 3.20 Inputs
-  * 3.20.1 GetButton()
-  * 3.20.2 GetKey()
-  * 3.20.3 GetAxis()
-  * 3.20.4 OnMouseDown()
-  
-#### 3.21 Delta Time
-#### 3.22 DatatypeScript
-#### 3.23 Invocar Funcões
+```
+
+```csharp
+//Value type variable
+Vector3 pos = transform.position;
+pos = new Vector3(0, 2, 0);
+
+//Reference type variable
+Transform tran = transform;
+tran.position = new Vector3(0, 2, 0);
+```
