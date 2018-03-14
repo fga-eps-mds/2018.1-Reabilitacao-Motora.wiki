@@ -29,4 +29,6 @@
 
 * [Git]()
 * [Framework Scrum](https://drive.google.com/file/d/1AMFAUN6POLTtx16ppFSGfmS32Gr9ezET/view?usp=sharing)
-* [C# + Unity](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Dojo-C%23---Unity)
+* [C#](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Dojo-C%23)
+* [Unity](https://github.com/fga-gpp-mds/2018.1-Reabilitacao-Motora/wiki/Dojo-Unity)
+
