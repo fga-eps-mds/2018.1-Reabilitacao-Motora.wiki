@@ -8,21 +8,23 @@ Esta aplicação é um auxílio para a reabilitação de pacientes que sofreram 
 
 | Nome                  | Disciplina | E-mail                     | Github              |
 |-----------------------|:----------:|----------------------------|---------------------|
-| Lucas Henrique Araújo Malta | EPS | lucas50xd@hotmail.com | [@lucasssm](https://github.com/lucasssm)|
 | Arthur Barbosa Diniz| EPS | arthurbdiniz@gmail.com| [@arthurbdiniz](https://github.com/arthurbdiniz) |
-| Victor Moura    | EPS        | victor_cmoura@hotmail.com     | [@victorcmoura](https://github.com/victorcmoura)|
+| Lucas Henrique Araújo Malta | EPS | lucas50xd@hotmail.com | [@lucasssm](https://github.com/lucasssm)|
+| Romeu Carvalho Antunes | EPS | romeucarvalho2009@hotmail.com | RomeuCarvalhoAntunes | 
 | Vitor Falcão Costa    | EPS        | vitorfhcosta@gmail.com     | [@vitorfhc](https://github.com/vitorfhc)|
+| Victor Moura    | EPS        | victor_cmoura@hotmail.com     | [@victorcmoura](https://github.com/victorcmoura)|
 
 
 ## Equipe de Desenvolvimento
 
 | Nome                  | Disciplina | E-mail                     | Github              |
 |-----------------------|:----------:|----------------------------|---------------------|
-| Djorkaeff Alexandre       | MDS        | djorkaeff.unb@gmail.com | [@djorkaeffalexandre](https://github.com/djorkaeffalexandre)   |
+| Alexandre Djorkaeff | MDS | djorkaeff.unb@gmail.com | [@djorkaeffalexandre](https://github.com/djorkaeffalexandre)   |
+| Davi Alves Bezerra |davialvb@gmail.com | [davialvb](https://github.com/davialvb)|
 | Guilherme de Lyra | MDS | guilyra12@gmail.com | [@guilhermedelyra](https://github.com/guilhermedelyra)|
 | Guilherme Siqueira Brandão | MDS | guilhersiqueira@gmail.com | [@guilhermesiqueira](https://github.com/guilhermesiqueira)|
 | João Lucas Sousa Reis | MDS | joao.lucas.ssr@gmail.com | [@jlucassr](https://github.com/jlucassr)|
-
+ 
 ## Coaches
 
 | Nome                  | Disciplina | E-mail                     | Github              |
